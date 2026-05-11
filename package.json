@@ -1,0 +1,25 @@
+{
+  "name": "fhevm-agent-skill",
+  "version": "1.0.0",
+  "description": "A production-ready SKILL.md for AI coding agents building confidential smart contracts with Zama FHEVM.",
+  "license": "MIT",
+  "scripts": {
+    "install:template": "npm install",
+    "compile": "npx hardhat compile",
+    "deploy:sepolia": "npx hardhat run templates/deploy.ts --network sepolia"
+  },
+  "devDependencies": {
+    "@fhevm/hardhat-plugin": "latest",
+    "@nomicfoundation/hardhat-ethers": "latest",
+    "@types/node": "latest",
+    "dotenv": "latest",
+    "hardhat": "latest",
+    "ts-node": "latest",
+    "typescript": "latest"
+  },
+  "dependencies": {
+    "@fhevm/solidity": "latest",
+    "ethers": "latest",
+    "fhevmjs": "latest"
+  }
+}
